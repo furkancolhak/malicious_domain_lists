@@ -45,6 +45,16 @@ blogspot.com
 tumblr.com
 medium.com
 sites.google.com
+storage.googleapis.com
+firebasestorage.googleapis.com
+commondatastorage.googleapis.com
+storage.cloud.google.com
+script.google.com
+htmlpreview.github.io
+githack.com
+gateway.pinata.cloud
+nftstorage.link
+w3s.link
 notion.site
 strikingly.com
 carrd.co
